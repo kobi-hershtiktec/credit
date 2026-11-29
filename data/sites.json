@@ -1539,5 +1539,12 @@
   "manual": [],
   "already_digital": false,
   "hiring_on_site": false
+ },
+ "http://www.gili-hadbarot.co.il/": {
+  "manual": [
+   "whatsapp_contact"
+  ],
+  "already_digital": false,
+  "hiring_on_site": false
  }
 }
