@@ -1546,5 +1546,61 @@
   ],
   "already_digital": false,
   "hiring_on_site": false
+ },
+ "http://plumber-israel.co.il/": {
+  "manual": [],
+  "already_digital": false,
+  "hiring_on_site": false
+ },
+ "https://www.d.co.il/19246790/29970/": {
+  "manual": [],
+  "already_digital": false,
+  "hiring_on_site": false
+ },
+ "https://moshikomoving.com/": {
+  "manual": [
+   "whatsapp_contact",
+   "call_to_schedule"
+  ],
+  "already_digital": false,
+  "hiring_on_site": false
+ },
+ "https://dorel-moving.co.il/": {
+  "manual": [],
+  "already_digital": false,
+  "hiring_on_site": false
+ },
+ "http://eden-haramot.co.il/": {
+  "manual": [
+   "whatsapp_contact"
+  ],
+  "already_digital": false,
+  "hiring_on_site": false
+ },
+ "https://www.skylift24.com/": {
+  "manual": [
+   "whatsapp_contact"
+  ],
+  "already_digital": false,
+  "hiring_on_site": false
+ },
+ "https://www.cln.co.il/?utm_source=google&utm_medium=organic&utm_campaign=gbp": {
+  "manual": [
+   "whatsapp_contact"
+  ],
+  "already_digital": false,
+  "hiring_on_site": false
+ },
+ "https://www.netpage.co.il/%D7%94%D7%95%D7%91%D7%9C%D7%95%D7%AA/%D7%94%D7%9E%D7%95%D7%91%D7%99%D7%9C-%D7%95%D7%99%D7%98%D7%95.htm": {
+  "manual": [],
+  "already_digital": false,
+  "hiring_on_site": false
+ },
+ "https://kesem-hadbarot.co.il/": {
+  "manual": [
+   "whatsapp_contact"
+  ],
+  "already_digital": false,
+  "hiring_on_site": false
  }
 }
