@@ -1602,5 +1602,108 @@
   ],
   "already_digital": false,
   "hiring_on_site": false
+ },
+ "http://rudov.co.il/": {
+  "manual": [],
+  "already_digital": false,
+  "hiring_on_site": false
+ },
+ "https://shefa-security.co.il/%D7%9E%D7%A6%D7%9C%D7%9E%D7%95%D7%AA-%D7%90%D7%91%D7%98%D7%97%D7%94-%D7%91%D7%A8%D7%90%D7%A9%D7%95%D7%9F-%D7%9C%D7%A6%D7%99%D7%95%D7%9F": {
+  "manual": [],
+  "already_digital": false,
+  "hiring_on_site": false
+ },
+ "https://dangates.co.il/": {
+  "manual": [
+   "whatsapp_contact",
+   "call_to_schedule"
+  ],
+  "already_digital": false,
+  "hiring_on_site": false
+ },
+ "http://www.ledico.com/": {
+  "manual": [],
+  "already_digital": false,
+  "hiring_on_site": false
+ },
+ "https://sashivuk.com/": {
+  "manual": [
+   "whatsapp_contact"
+  ],
+  "already_digital": false,
+  "hiring_on_site": false
+ },
+ "https://pcpart.co.il/": {
+  "manual": [
+   "whatsapp_contact",
+   "call_to_schedule"
+  ],
+  "already_digital": false,
+  "hiring_on_site": false
+ },
+ "http://hagbi.co.il/": {
+  "manual": [],
+  "already_digital": false,
+  "hiring_on_site": false
+ },
+ "http://www.service-plus.co.il/": {
+  "manual": [
+   "call_to_schedule"
+  ],
+  "already_digital": false,
+  "hiring_on_site": false
+ },
+ "https://kirornisim.co.il/": {
+  "manual": [
+   "whatsapp_contact",
+   "call_to_schedule"
+  ],
+  "already_digital": false,
+  "hiring_on_site": false
+ },
+ "https://6af9e6fd23e43.site123.me/": {
+  "manual": [
+   "whatsapp_contact",
+   "call_to_schedule"
+  ],
+  "already_digital": false,
+  "hiring_on_site": false
+ },
+ "https://adimoving.co.il/": {
+  "manual": [
+   "whatsapp_contact"
+  ],
+  "already_digital": false,
+  "hiring_on_site": false
+ },
+ "https://amit-tech.com/?utm_source=google_business_profile&utm_medium=gbp&utm_campaign=gbp": {
+  "manual": [
+   "whatsapp_contact",
+   "call_to_schedule"
+  ],
+  "already_digital": false,
+  "hiring_on_site": false
+ },
+ "https://digisire.co.il/?utm_source=google&utm_medium=gbp&utm_campaign=business_profile": {
+  "manual": [
+   "whatsapp_contact"
+  ],
+  "already_digital": true,
+  "hiring_on_site": false
+ },
+ "https://www.d.co.il/12179000/17860/": {
+  "manual": [],
+  "already_digital": false,
+  "hiring_on_site": false
+ },
+ "https://netzertovala.co.il/": {
+  "manual": [],
+  "already_digital": false,
+  "hiring_on_site": false
+ },
+ "http://www.tevel-logistics.com/": {
+  "manual": [],
+  "already_digital": false,
+  "hiring_on_site": false
  }
 }
