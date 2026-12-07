@@ -1705,5 +1705,86 @@
   "manual": [],
   "already_digital": false,
   "hiring_on_site": false
+ },
+ "http://www.meterani.com/": {
+  "manual": [
+   "pdf_form"
+  ],
+  "already_digital": false,
+  "hiring_on_site": false
+ },
+ "http://www.electriciansil.com/": {
+  "manual": [
+   "call_to_schedule"
+  ],
+  "already_digital": false,
+  "hiring_on_site": false
+ },
+ "https://energy-sys.co.il/": {
+  "manual": [
+   "whatsapp_contact",
+   "call_to_schedule"
+  ],
+  "already_digital": false,
+  "hiring_on_site": false
+ },
+ "http://www.cleaning.co.il/": {
+  "manual": [
+   "whatsapp_contact"
+  ],
+  "already_digital": false,
+  "hiring_on_site": false
+ },
+ "https://adivim.co.il/": {
+  "manual": [],
+  "already_digital": false,
+  "hiring_on_site": false
+ },
+ "http://www.evgenymoving.co.il/": {
+  "manual": [
+   "whatsapp_contact"
+  ],
+  "already_digital": false,
+  "hiring_on_site": false
+ },
+ "https://meitavmoving.co.il/": {
+  "manual": [
+   "whatsapp_contact",
+   "call_to_schedule"
+  ],
+  "already_digital": false,
+  "hiring_on_site": false
+ },
+ "https://adel-moving.com/": {
+  "manual": [
+   "whatsapp_contact",
+   "call_to_schedule"
+  ],
+  "already_digital": false,
+  "hiring_on_site": false
+ },
+ "https://www.d.co.il/73053940/17790/": {
+  "manual": [],
+  "already_digital": false,
+  "hiring_on_site": false
+ },
+ "https://expressmazganim.co.il/": {
+  "manual": [],
+  "already_digital": false,
+  "hiring_on_site": false
+ },
+ "http://www.mizugneto.co.il/": {
+  "manual": [
+   "whatsapp_contact"
+  ],
+  "already_digital": false,
+  "hiring_on_site": false
+ },
+ "https://www.polish-tifferet.co.il/": {
+  "manual": [
+   "call_to_schedule"
+  ],
+  "already_digital": false,
+  "hiring_on_site": false
  }
 }
