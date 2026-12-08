@@ -1786,5 +1786,14 @@
   ],
   "already_digital": false,
   "hiring_on_site": false
+ },
+ "https://nitzotz.com/?utm_source=GMB&utm_medium=organic&utm_campaign=google_my_business": {
+  "manual": [
+   "pdf_form",
+   "whatsapp_contact",
+   "call_to_schedule"
+  ],
+  "already_digital": false,
+  "hiring_on_site": false
  }
 }
