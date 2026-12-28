@@ -9,6 +9,9 @@
 - צריך סוד ב-GitHub בשם `GOOGLE_PLACES_API_KEY`.
 - הרצה ידנית: `python -m lead_finder.run`
 
+- סריקת עסקים גדולים (ידנית בלבד): `python -m lead_finder.big`, או הפעלת ה-workflow עם `scan = big`.
+  התוצאה ב-`output/big_leads.csv`, מדורגת לפי סימני גודל. המחזור עצמו לא מאומת.
+
 ## מה יוצא
 - `output/leads.csv`: כל העסקים, ממוינים לפי ציון (נפתח באקסל / Google Sheets).
 - `output/summary.md`: השוואה בין הענפים.

@@ -2,6 +2,12 @@ name: Lead scan
 
 on:
   workflow_dispatch:
+    inputs:
+      scan:
+        description: "daily = field services, big = larger businesses"
+        type: choice
+        options: [daily, big]
+        default: daily
   schedule:
     - cron: "17 3 * * *" # daily ~06:17 Israel; each run fetches at most 25 new queries
 
@@ -19,7 +25,7 @@ jobs:
         with:
           python-version: "3.11"
       - run: python -m unittest
-      - run: python -m lead_finder.run
+      - run: python -m lead_finder.${{ inputs.scan == 'big' && 'big' || 'run' }}
         env:
           GOOGLE_PLACES_API_KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
       - name: Commit results

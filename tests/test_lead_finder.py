@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 from unittest import mock
 
-from lead_finder import run, signals
+from lead_finder import big, run, signals
 
 
 def place(pid, name, reviews=(), count=40, website="https://x.co.il"):
@@ -15,6 +15,16 @@ def place(pid, name, reviews=(), count=40, website="https://x.co.il"):
         "websiteUri": website,
         "reviews": [{"rating": 1, "originalText": {"text": t}} for t in reviews],
     }
+
+
+class SizeSignalsTest(unittest.TestCase):
+    def test_staff_count(self):
+        points, ev = big.size_signals("החברה מעסיקה כ-60 עובדים", "חברה בע״מ", 0)
+        self.assertEqual(set(ev), {"staff", "ltd"})
+        self.assertEqual(points, 7)
+
+    def test_job_number_is_not_staff(self):
+        self.assertNotIn("staff", big.size_signals("דרושים משרה 101 עובדי שטח", "x", 0)[1])
 
 
 class SignalsTest(unittest.TestCase):
